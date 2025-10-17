@@ -10,7 +10,7 @@ export default function App(){
   return (
       <>
       <Routes>
-          <Route index element ={<StudentProfile/>}></Route>
+          <Route path='/StudentProfile'element ={<StudentProfile/>}></Route>
                 <Route path='/student'element ={<Student/>}></Route>
                  <Route path='/student1' element ={<Student1/>}></Route>
                  <Route path='/student3'element ={<Student3/>}></Route>
