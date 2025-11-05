@@ -1,7 +1,4 @@
-import { useNavigate,Link } from 'react-router-dom'
-import Student from './Student'
-import Student1 from './student1'
-import Student3 from './student3'
+import {Link } from 'react-router-dom'
 
 export default function StudentProfile() {
   return (
